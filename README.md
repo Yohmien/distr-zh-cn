@@ -4,6 +4,8 @@
 
 点击下拉框可搜索中文名、英文名或语言代码，例如 `中文`、`zh`、`English`、`en`。方向键选择，回车确认，Esc 取消。切换时页面刷新，请先保存工作。偏好保存在浏览器的 `distr_ui_lang` Cookie 中，有效期一年，同主机的不同端口共享。组织设置里的选择也只影响当前浏览器。
 
+[登录页](docs/login.png) · [个人设置搜索示例](docs/profile.png) · [组织设置](docs/organization.png)
+
 ## 自动载入
 
 需要 Git、Node.js 22 或 24、npm、Docker 和支持 `!override` 的 Docker Compose（2.24.4 或以上）。先启动官方 Quickstart。以下命令在包含 `docker-compose.yaml` 的目录执行，适用于 PowerShell 7 或 Bash。

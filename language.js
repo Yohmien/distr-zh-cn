@@ -116,7 +116,8 @@
     input.oninput = () => {
       const query = input.value.trim().toLowerCase()
       choices = languages.filter((item) =>
-        [item.code, item.name, ...item.aliases.split(' ')].some((word) => word.toLowerCase().includes(query)),
+        item.name.toLowerCase().includes(query) ||
+        [item.code, ...item.aliases.split(' ')].some((word) => word.toLowerCase().startsWith(query)),
       )
       active = 0
       render()
