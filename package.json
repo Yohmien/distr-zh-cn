@@ -1,0 +1,9 @@
+{
+  "name": "distr-zh-cn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "acorn": "8.15.0"
+  }
+}

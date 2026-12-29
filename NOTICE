@@ -1,0 +1,9 @@
+Distr 中文语言包 / distr-zh-cn
+Unofficial community project. English UI strings are adapted and translated
+from Distr CE 4.14.0, Copyright 2024 Glasskube, Inc. (Apache-2.0).
+https://github.com/distr-sh/distr/tree/4.14.0
+
+The installer locally creates translated copies of three frontend files.
+The original release and its third-party notices are available at
+https://github.com/distr-sh/distr/blob/4.14.0/NOTICE
+No compiled Distr assets are included in this repository.
